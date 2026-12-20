@@ -1,20 +1,18 @@
-```html
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,45:101D3A,100:1D4ED8&text=DILDAR%20AHMED&fontSize=58&fontColor=E8C878&fontAlignY=42&desc=ASPIRING%20SOFTWARE%20QUALITY%20ASSURANCE%20ENGINEER&descSize=15&descColor=FFFFFF&descAlignY=62&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,45:101D3A,100:1D4ED8&text=DILDAR%20AHMED&fontSize=58&fontColor=E8C878&fontAlignY=42&desc=SOFTWARE%20QUALITY%20ASSURANCE%20ENGINEER&descSize=15&descColor=FFFFFF&descAlignY=62&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E8C878&center=true&vCenter=true&width=700&lines=SOFTWARE+QUALITY+ASSURANCE;MANUAL+%26+AUTOMATION+TESTING;API+TESTING+%26+VALIDATION;FINDING+BUGS.+IMPROVING+QUALITY."/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20QUALITY%20ASSURANCE-C9A84C?style=for-the-badge&labelColor=080B16"/>
-<img src="https://img.shields.io/badge/DEGREE-BS%20SOFTWARE%20ENGINEERING-2563EB?style=for-the-badge&labelColor=080B16"/>
+<img src="https://img.shields.io/badge/FOCUS-SQA%20ENGINEERING-C9A84C?style=for-the-badge&labelColor=080B16"/>
+<img src="https://img.shields.io/badge/EDUCATION-BS%20SOFTWARE%20ENGINEERING-2563EB?style=for-the-badge&labelColor=080B16"/>
 
 <br/><br/>
 
-<a href="https://github.com/dildarahmedahmed9">
 <img src="https://komarev.com/ghpvc/?username=dildarahmedahmed9&style=for-the-badge&color=1E40AF&label=PROFILE+VIEWS"/>
-</a>
 
 </div>
 
@@ -28,12 +26,15 @@
 
 **Aspiring Software Quality Assurance Engineer**
 
-🎓 BS Software Engineering Student  
-🏛️ University of Sindh, Jamshoro, Pakistan  
-🔍 Interested in Software Testing & Quality Assurance  
+🎓 BS Software Engineering Student
+
+🏛️ University of Sindh, Jamshoro, Pakistan
+
+🔍 Interested in Software Testing & Quality Assurance
+
 ⚡ Passionate about finding defects and improving software quality.
 
-*My goal is to help build reliable, efficient and high-quality software.*
+*Building reliable software through quality, precision and testing.*
 
 </div>
 
@@ -41,43 +42,39 @@
 
 <h2 align="center">✦ EDUCATION ✦</h2>
 
-<table align="center">
-<tr>
-<td align="center" width="100%">
+<div align="center">
 
-🎓 **BACHELOR OF SCIENCE**
+<img src="https://img.shields.io/badge/DEGREE-BACHELOR%20OF%20SCIENCE-C9A84C?style=for-the-badge&labelColor=080B16"/>
 
 ### Software Engineering
 
 University of Sindh, Jamshoro
 
-Pakistan
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">✦ SQA KNOWLEDGE & INTERESTS ✦</h2>
-
-<div align="center">
-
-| AREA | FOCUS |
-|:---|:---|
-| Manual Testing | Functional & Exploratory Testing |
-| Test Documentation | Test Cases & Test Scenarios |
-| Test Execution | Test Execution & Result Analysis |
-| Regression Testing | Regression, Smoke & Sanity Testing |
-| Bug Reporting | Defect Identification & Reporting |
-| API Testing | API Requests & Response Validation |
-| Automation Testing | Learning Test Automation |
+Pakistan 🇵🇰
 
 </div>
 
 ---
 
-<h2 align="center">✦ TECHNOLOGY STACK ✦</h2>
+<h2 align="center">✦ SQA KNOWLEDGE ✦</h2>
+
+<div align="center">
+
+| DOMAIN | FOCUS |
+|:---|:---|
+| Manual Testing | Functional & Exploratory Testing |
+| Test Documentation | Test Cases & Test Scenarios |
+| Test Execution | Execution & Result Analysis |
+| Regression Testing | Smoke, Sanity & Regression |
+| Bug Reporting | Defect Identification & Reporting |
+| API Testing | API Requests & Response Validation |
+| Automation | Learning Test Automation |
+
+</div>
+
+---
+
+<h2 align="center">✦ TOOLS & TECHNOLOGIES ✦</h2>
 
 <div align="center">
 
@@ -87,7 +84,7 @@ Pakistan
 
 <br/><br/>
 
-**TESTING & QUALITY TOOLS**
+**TESTING TOOLS**
 
 <img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
@@ -97,27 +94,27 @@ Pakistan
 
 ---
 
-<h2 align="center">✦ WHAT I AM WORKING TOWARDS ✦</h2>
+<h2 align="center">✦ PROFESSIONAL GOALS ✦</h2>
 
 <div align="center">
 
-🔹 Strengthening Manual Testing Fundamentals
+🔹 Strengthening Manual Testing Skills
 
-🔹 Improving Test Case Design & Documentation
+🔹 Improving Test Case Design
 
-🔹 Learning API Testing and Automation
+🔹 Learning API Testing & Automation
 
 🔹 Understanding Software Defect Life Cycle
 
-🔹 Building Professional SQA Skills
+🔹 Enhancing Software Quality
 
-🔹 Continuous Learning & Career Growth
+🔹 Continuous Learning & Professional Growth
 
 </div>
 
 ---
 
-<h2 align="center">✦ GITHUB ACTIVITY ✦</h2>
+<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
 
 <div align="center">
 
@@ -135,7 +132,7 @@ Pakistan
 
 ---
 
-<h2 align="center">✦ LET'S CONNECT ✦</h2>
+<h2 align="center">✦ CONNECT WITH ME ✦</h2>
 
 <div align="center">
 
@@ -144,7 +141,7 @@ Pakistan
 </a>
 
 <a href="mailto:dildarahmedahmed9@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/dildarahmedahmed9">
@@ -160,5 +157,3 @@ Pakistan
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:101D3A,100:050816&height=130&section=footer"/>
 
 </div>
-```
-
