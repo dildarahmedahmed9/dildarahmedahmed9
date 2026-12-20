@@ -1,175 +1,144 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:BF953F,50:FCF6BA,100:AA771C"/>
+<!-- PREMIUM ROYAL BURGUNDY HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:12000D,25:3B1029,55:781D4B,80:B76E8D,100:F0C7D5&height=260&section=header&text=DILDAR%20AHMED&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20QUALITY%20ASSURANCE%20ENGINEER&descSize=16&descColor=FCE8EF&descAlignY=60&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&weight=700&size=55&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=850&height=85&lines=DILDAR+AHMED"/>
-
-<h3>𝑺𝑶𝑭𝑻𝑾𝑨𝑹𝑬 𝑸𝑼𝑨𝑳𝑰𝑻𝒀 𝑨𝑺𝑺𝑼𝑹𝑨𝑵𝑪𝑬</h3>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&size=17&duration=3000&pause=1000&color=E5E7EB&center=true&vCenter=true&width=650&lines=PRECISION+IS+MY+STANDARD.;QUALITY+IS+MY+PASSION.;EXCELLENCE+IN+EVERY+DETAIL."/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/◈_SPECIALIZATION-SQA-D4AF37?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/◈_EDUCATION-BSSE-C0C0C0?style=for-the-badge&labelColor=080808"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Playfair+Display&weight=700&size=25&duration=2800&pause=900&color=E9B6CA&center=true&vCenter=true&width=750&lines=WELCOME+TO+MY+GITHUB+PROFILE;ASPIRING+SQA+ENGINEER;SOFTWARE+TESTING+%7C+QUALITY+ASSURANCE;LEARN.+TEST.+IMPROVE.+GROW."/>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=dildarahmedahmed9&style=for-the-badge&color=AA771C&label=PROFILE+VISITORS"/>
+<img src="https://img.shields.io/badge/ASPIRING-SQA%20ENGINEER-781D4B?style=for-the-badge&labelColor=12000D"/>
+<img src="https://img.shields.io/badge/BS-SOFTWARE%20ENGINEERING-B76E8D?style=for-the-badge&labelColor=12000D"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20QUALITY-F0C7D5?style=for-the-badge&labelColor=3B1029"/>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:AA771C,50:FCF6BA,100:AA771C"/>
+**🎓 University of Sindh, Jamshoro**
 
-</div>
-
-<h2 align="center">𝟎𝟏 ── THE IDENTITY</h2>
-
-<div align="center">
-
-# Dildar Ahmed
-
-### Aspiring Software Quality Assurance Engineer
-
-**BS Software Engineering Student**
-
-University of Sindh · Jamshoro · Pakistan
-
-<br/>
-
-*Driven by curiosity. Focused on quality. Inspired by excellence.*
+*Software Engineering Student | Pakistan*
 
 </div>
 
 ---
 
-<h2 align="center">𝟎𝟐 ── ACADEMIC PROFILE</h2>
+<div align="center">
+
+# ✦ ABOUT ME ✦
+
+</div>
+
+<p align="center">
+I am a Software Engineering student interested in Software Quality Assurance, software testing and technology.
+<br/><br/>
+My goal is to build strong testing skills, identify software defects and contribute to delivering reliable, high-quality applications.
+</p>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/DEGREE-BACHELOR%20OF%20SCIENCE-D4AF37?style=for-the-badge&labelColor=080808"/>
-
-### SOFTWARE ENGINEERING
-
-University of Sindh, Jamshoro
-
-PAKISTAN 🇵🇰
+🔍 Software Quality Assurance  
+🧪 Manual Software Testing  
+⚙️ Automation Testing  
+🌐 API Testing  
+🚀 Continuous Learning  
 
 </div>
 
 ---
 
-<h2 align="center">𝟎𝟑 ── QUALITY & TESTING</h2>
+<div align="center">
+
+# ✦ EDUCATION ✦
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="100%">
+
+### 🎓 BS SOFTWARE ENGINEERING
+
+**University of Sindh, Jamshoro**
+
+Pakistan
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MANUAL%20TESTING-D4AF37?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/AUTOMATION%20TESTING-C0C0C0?style=for-the-badge&labelColor=080808"/>
+# ✦ TECHNICAL SKILLS ✦
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/API%20TESTING-D4AF37?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/BUG%20REPORTING-C0C0C0?style=for-the-badge&labelColor=080808"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/TEST%20CASE%20DESIGN-D4AF37?style=for-the-badge&labelColor=080808"/>
-<img src="https://img.shields.io/badge/REGRESSION%20TESTING-C0C0C0?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/MANUAL%20TESTING-781D4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AUTOMATION%20TESTING-9B4168?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API%20TESTING-B76E8D?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<h2 align="center">𝟎𝟒 ── TECHNICAL COLLECTION</h2>
-
 <div align="center">
 
-### DEVELOPMENT TECHNOLOGIES
+# ✦ TOOLS & TECHNOLOGIES ✦
 
-<img src="https://skillicons.dev/icons?i=python,js,git,github&theme=dark"/>
-
-<br/><br/>
-
-### SOFTWARE TESTING TOOLS
-
-<img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/PLAYWRIGHT-12000D?style=for-the-badge&logo=playwright&logoColor=F0C7D5"/>
+<img src="https://img.shields.io/badge/POSTMAN-3B1029?style=for-the-badge&logo=postman&logoColor=F0C7D5"/>
+<img src="https://img.shields.io/badge/GIT-781D4B?style=for-the-badge&logo=git&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/GITHUB-12000D?style=for-the-badge&logo=github&logoColor=F0C7D5"/>
+<img src="https://img.shields.io/badge/VS%20CODE-3B1029?style=for-the-badge&logo=visualstudiocode&logoColor=F0C7D5"/>
 
 </div>
 
 ---
 
-<h2 align="center">𝟎𝟓 ── PROFESSIONAL PHILOSOPHY</h2>
-
 <div align="center">
 
-| PRINCIPLE | COMMITMENT |
-|:---:|:---|
-| QUALITY | Never compromise on quality |
-| PRECISION | Pay attention to every detail |
-| ANALYSIS | Think critically and logically |
-| GROWTH | Learn something new every day |
-| RELIABILITY | Build trust through better testing |
+# ✦ GITHUB STATISTICS ✦
 
-<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9&show_icons=true&hide_border=true&bg_color=12000D&title_color=F0C7D5&icon_color=B76E8D&text_color=FFFFFF"/>
 
-### ❝ QUALITY IS NOT AN OPTION. IT IS A STANDARD. ❞
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9&layout=compact&hide_border=true&bg_color=12000D&title_color=F0C7D5&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=dildarahmedahmed9&hide_border=true&background=12000D&ring=F0C7D5&fire=B76E8D&currStreakLabel=F0C7D5&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B98A9E"/>
 
 </div>
 
 ---
 
-<h2 align="center">𝟎𝟔 ── GITHUB ANALYTICS</h2>
-
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9&show_icons=true&hide_border=true&bg_color=080808&title_color=D4AF37&icon_color=C0C0C0&text_color=FFFFFF&rank_icon=github"/>
+# ✦ CONNECT WITH ME ✦
 
-<br/><br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9&layout=compact&hide_border=true&bg_color=080808&title_color=D4AF37&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=dildarahmedahmed9&hide_border=true&background=080808&ring=D4AF37&fire=FCF6BA&currStreakLabel=D4AF37&sideLabels=C0C0C0&dates=AAAAAA"/>
-
-</div>
-
----
-
-<h2 align="center">𝟎𝟕 ── ESTABLISH CONNECTION</h2>
-
-<div align="center">
+<a href="https://github.com/dildarahmedahmed9">
+<img src="https://img.shields.io/badge/GITHUB-12000D?style=for-the-badge&logo=github&logoColor=F0C7D5"/>
+</a>
 
 <a href="https://www.linkedin.com/in/dildar-ahmed-462174308">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-D4AF37?style=for-the-badge&logo=linkedin&logoColor=black"/>
+<img src="https://img.shields.io/badge/LINKEDIN-781D4B?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a>
 
 <a href="mailto:dildarahmedahmed9@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-C0C0C0?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
-
-<a href="https://github.com/dildarahmedahmed9">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-B76E8D?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:AA771C,50:FCF6BA,100:AA771C"/>
+**"QUALITY IS NOT AN ACT, IT IS A HABIT."**
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&weight=700&size=27&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=650&lines=DILDAR+AHMED;QUALITY.+PRECISION.+EXCELLENCE."/>
-
-<sub>SOFTWARE QUALITY ASSURANCE · PAKISTAN</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:292524,100:AA771C&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0C7D5,35:B76E8D,70:781D4B,100:12000D&height=150&section=footer"/>
 
 </div>
-s
