@@ -1,101 +1,87 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:09090B,50:312E81,100:7C3AED&height=8"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,50:0F172A,100:0369A1&height=230&section=header&text=DILDAR%20AHMED&fontSize=60&fontColor=38BDF8&animation=fadeIn&fontAlignY=40&desc=SOFTWARE%20QUALITY%20ASSURANCE&descSize=20&descColor=FFFFFF&descAlignY=65"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=INITIALIZING+QUALITY+ASSURANCE...;TESTING+APPLICATIONS...;IDENTIFYING+SOFTWARE+DEFECTS...;BUILDING+BETTER+SOFTWARE."/>
 
 <br/>
 
-# ◈ DILDAR AHMED ◈
-
-### SOFTWARE QUALITY ASSURANCE ENGINEER
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=QUALITY+IS+NOT+AN+ACCIDENT.;TESTING+WITH+PURPOSE.;FINDING+BUGS%2C+BUILDING+TRUST.;EXCELLENCE+THROUGH+PRECISION."/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/SQA-ENGINEERING-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/BS-SOFTWARE%20ENGINEERING-A78BFA?style=flat-square"/>
-<img src="https://img.shields.io/badge/LOCATION-PAKISTAN-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20GROWING-0EA5E9?style=for-the-badge&labelColor=020617"/>
+<img src="https://img.shields.io/badge/DOMAIN-SQA-38BDF8?style=for-the-badge&labelColor=020617"/>
 
 <br/><br/>
 
-<a href="https://github.com/dildarahmedahmed9">
-<img src="https://komarev.com/ghpvc/?username=dildarahmedahmed9&style=for-the-badge&color=7C3AED&label=VISITORS"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=dildarahmedahmed9&style=for-the-badge&color=0284C7&label=PROFILE+ACCESS"/>
 
 </div>
 
 ---
 
-## 01. THE PROFILE
+<h2 align="center">⌘ SYSTEM PROFILE</h2>
 
-<table>
-<tr>
-<td width="60%">
-
-### Dildar Ahmed
-
-Aspiring Software Quality Assurance Engineer and BS Software Engineering student at the University of Sindh, Jamshoro.
-
-Interested in software testing, identifying defects, improving application reliability and learning modern QA practices.
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://img.shields.io/badge/ROLE-Aspiring%20SQA%20Engineer-7C3AED?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20GROWING-16A34A?style=for-the-badge"/>
-
-</td>
-</tr>
-</table>
+```yaml
+Name: Dildar Ahmed
+Role: Aspiring SQA Engineer
+Education: BS Software Engineering
+University: University of Sindh, Jamshoro
+Country: Pakistan
+Interests:
+  - Software Testing
+  - Quality Assurance
+  - Bug Detection
+  - Test Automation
+  - API Testing
+```
 
 ---
 
-## 02. EDUCATION
+<h2 align="center">◈ ABOUT ME</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/UNIVERSITY-UNIVERSITY%20OF%20SINDH-312E81?style=for-the-badge"/>
+I am a Software Engineering student with a strong interest in Software Quality Assurance.
 
-### Bachelor of Science in Software Engineering
+My focus is on understanding how applications work, identifying defects, improving reliability and developing professional software testing skills.
 
-**Jamshoro, Pakistan 🇵🇰**
+**My mindset: Test deeply. Think critically. Improve continuously.**
 
 </div>
 
 ---
 
-## 03. QUALITY ASSURANCE AREAS
+<h2 align="center">▣ QUALITY ENGINEERING</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MANUAL%20TESTING-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AUTOMATION%20TESTING-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MANUAL_TESTING-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AUTOMATION_TESTING-0369A1?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/API%20TESTING-4F46E5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BUG%20REPORTING-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/API_TESTING-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUG_REPORTING-075985?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/REGRESSION%20TESTING-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEST%20DOCUMENTATION-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEST_CASES-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REGRESSION_TESTING-0369A1?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 04. TECH TOOLKIT
+<h2 align="center">⌘ TECHNICAL ENVIRONMENT</h2>
 
 <div align="center">
 
-### Languages & Development
+**DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=python,js,git,github&theme=dark"/>
 
-### Testing Ecosystem
+<br/><br/>
+
+**QUALITY ASSURANCE TOOLS**
 
 <img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
@@ -105,46 +91,48 @@ Interested in software testing, identifying defects, improving application relia
 
 ---
 
-## 05. MY MISSION
-
-> "Great software is not just built. It is tested, refined and trusted."
-
-- Improve software quality and reliability.
-- Develop stronger testing strategies.
-- Identify and document software defects.
-- Learn modern testing technologies.
-- Grow as a professional SQA Engineer.
-
----
-
-## 06. GITHUB INSIGHTS
+<h2 align="center">◈ EDUCATION</h2>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=7C3AED&text_color=FFFFFF"/>
+<img src="https://img.shields.io/badge/BS-SOFTWARE%20ENGINEERING-0284C7?style=for-the-badge"/>
 
-<br/><br/>
+### University of Sindh
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=FFFFFF"/>
-
-<br/><br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=dildarahmedahmed9&hide_border=true&background=09090B&ring=A78BFA&fire=7C3AED&currStreakLabel=A78BFA&sideLabels=FFFFFF&dates=AAAAAA"/>
+Jamshoro, Pakistan 🇵🇰
 
 </div>
 
 ---
 
-## 07. LET'S CONNECT
+<h2 align="center">▤ GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=E2E8F0"/>
+
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=dildarahmedahmed9&hide_border=true&background=020617&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8"/>
+
+</div>
+
+---
+
+<h2 align="center">⌘ CONNECT TO MY NETWORK</h2>
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/dildar-ahmed-462174308">
-<img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:dildarahmedahmed9@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-A78BFA?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-38BDF8?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
 <a href="https://github.com/dildarahmedahmed9">
@@ -153,14 +141,10 @@ Interested in software testing, identifying defects, improving application relia
 
 <br/><br/>
 
-### ◈ DILDAR AHMED ◈
+### `QUALITY IS BUILT, NOT ASSUMED.`
 
-**TEST • ANALYZE • IMPROVE • REPEAT**
+<sub>© DILDAR AHMED | SOFTWARE QUALITY ASSURANCE</sub>
 
-<sub>Crafting quality through continuous learning.</sub>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0369A1&height=120&section=footer"/>
 
 </div>
