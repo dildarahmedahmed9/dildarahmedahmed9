@@ -1,70 +1,89 @@
-# Dildar Ahmed | Software Quality Assurance Engineer
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+SQA+Engineer;Manual+Testing+%7C+Automation+Testing;API+Testing+%7C+Software+Quality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Aspiring+SQA+Engineer;Manual+Testing+%7C+Automation+Testing;API+Testing+%7C+Software+Quality)" alt="Typing SVG" /> \</p>
+<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/dildarahmedahmed9](https://github.com/dildarahmedahmed9)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/dildar-ahmed-462174308](https://www.linkedin.com/in/dildar-ahmed-462174308)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:dildarahmedahmed9\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,40:14213D,100:1E40AF&height=220&section=header&text=DILDAR%20AHMED&fontSize=55&fontColor=E8C878&fontAlignY=38&desc=SOFTWARE%20QUALITY%20ASSURANCE%20ENGINEER&descSize=17&descColor=FFFFFF&descAlignY=60&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=C9A84C&center=true&vCenter=true&width=650&lines=Manual+Testing;Automation+Testing;API+Testing;Software+Quality+Assurance"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/PROFILE-SQA%20FOCUSED-C9A84C?style=for-the-badge&labelColor=101827"/>
+<img src="https://img.shields.io/badge/EDUCATION-BS%20SOFTWARE%20ENGINEERING-1E40AF?style=for-the-badge&labelColor=101827"/>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / PROFESSIONAL PROFILE
 
-I am Dildar Ahmed, a BS Software Engineering student at the University of Sindh, Jamshoro, with a strong interest in Software Quality Assurance and Software Testing.
+I am **Dildar Ahmed**, a Software Engineering student at the University of Sindh, Jamshoro, with a strong interest in Software Quality Assurance.
 
-I am focused on learning software testing methodologies, identifying defects, improving application quality, and developing practical testing skills.
+Focused on software testing, defect identification, test documentation and improving application quality through systematic testing practices.
 
-- 🔍 Interested in Software Quality Assurance.
-- 🧪 Learning Manual and Automation Testing.
-- 🐞 Interested in bug identification and reporting.
-- 🌐 Exploring API Testing.
-- 🚀 Working towards becoming a professional SQA Engineer.
-
-## 🎓 Education
+## 02 / EDUCATION
 
 **Bachelor of Science in Software Engineering (BSSE)**
 
 University of Sindh, Jamshoro, Pakistan.
 
-## 🛠️ Skills & Technologies
+## 03 / SQA COMPETENCIES
 
-### Software Testing
+| DOMAIN | SKILLS |
+|:---|:---|
+| Manual Testing | Functional Testing |
+| Test Management | Test Case Design & Execution |
+| Quality Testing | Regression, Smoke & Sanity |
+| Defect Management | Bug Identification & Reporting |
+| API Testing | API Validation |
+| Automation | Automated Testing |
 
-- Manual Testing
-- Functional Testing
-- Regression Testing
-- Smoke Testing
-- Sanity Testing
-- Test Case Design
-- Bug Reporting
+## 04 / TOOLS & TECHNOLOGIES
 
-### Tools & Technologies
+<div align="center">
 
-- Postman
-- Playwright
-- Selenium (Learning)
-- Jira (Learning)
-- Git & GitHub
+<img src="https://skillicons.dev/icons?i=python,js,git,github" />
 
-### Programming
+<br/><br/>
 
-- Python (Learning)
-- JavaScript (Learning)
+<img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/PLAYWRIGHT-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 
-## 📂 Projects
+</div>
 
-*Practical testing projects will be added here as they are developed.*
+## 05 / PROFESSIONAL FOCUS
 
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=dildarahmedahmed9\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dildarahmedahmed9\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
-
-## 🤝 Connect With Me
-
-- **LinkedIn:** [https://www.linkedin.com/in/dildar-ahmed-462174308](https://www.linkedin.com/in/dildar-ahmed-462174308)
-- **GitHub:** [https://github.com/dildarahmedahmed9](https://github.com/dildarahmedahmed9)
-- **Email:** [dildarahmedahmed9@gmail.com](mailto\:dildarahmedahmed9@gmail.com)
+- Software Quality Assurance
+- Manual & Automation Testing
+- API Testing
+- Software Reliability
+- Defect Prevention
+- Continuous Learning
 
 ---
 
-\<p align="center">
-&#x20; \<b>Learning | Testing | Improving Software Quality\</b>
-\</p>
+## 06 / CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/dildar-ahmed-462174308">
+<img src="https://img.shields.io/badge/LINKEDIN-PROFILE-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:dildarahmedahmed9@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-C9A84C?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/dildarahmedahmed9">
+<img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**DILDAR AHMED**
+
+*QUALITY · PRECISION · RELIABILITY*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E40AF,50:14213D,100:080B16&height=120&section=footer"/>
+
+</div>
